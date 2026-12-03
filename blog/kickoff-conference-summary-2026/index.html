@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCDC-Network: Kick-Off Summary | DCDC Network</title>
+    <meta name="description" content="Talks, eleven workshops and the first working groups: a summary of the DCDC Network Kick-Off Conference, University of Aruba, 10 to 12 November 2026.">
+    <meta property="og:title" content="DCDC-Network: Kick-Off Summary">
+    <meta property="og:description" content="Talks, eleven workshops and the first working groups: a summary of the DCDC Network Kick-Off Conference, University of Aruba, 10 to 12 November 2026.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/kickoff-photo-ek107422.jpg">
+    <meta property="og:url" content="https://dcdc.network/blog/kickoff-conference-summary-2026/">
+    <meta name="twitter:card" content="summary_large_image">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .author { display: inline-flex; align-items: center; gap: 8px; }
+        .author img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); }
+
+        :root {
+            --navy:       #091f38;
+            --teal:       #2e8894;
+            --purple:     #2e3192;
+            --light-teal: #e8f5f7;
+            --text:       #2d3748;
+            --muted:      #4a5568;
+            --border:     #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: #fff;
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+        /* ── Nav ── */
+        .site-nav {
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+            padding: 12px 0;
+        }
+        .site-nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo img { height: 36px; width: auto; display: block; }
+        .nav-links { display: flex; gap: 24px; list-style: none; }
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--navy); }
+        .nav-links a.active {
+            color: var(--navy);
+            border-bottom: 2px solid var(--teal);
+            padding-bottom: 2px;
+        }
+
+        /* ── Breadcrumb ── */
+        .breadcrumb { padding: 16px 0 0; font-size: 0.85rem; color: #718096; }
+        .breadcrumb a { color: var(--muted); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        .breadcrumb .sep { margin: 0 6px; }
+
+        /* ── Article header ── */
+        .article-header { padding: 32px 0 0; max-width: 720px; }
+
+        .post-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            display: inline-block;
+            background: var(--light-teal);
+            color: var(--teal);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+        .post-date { font-size: 0.85rem; color: var(--muted); }
+
+        .article-header h1 {
+            font-size: 2rem;
+            color: var(--navy);
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+        .article-header .lead {
+            font-size: 1.1rem;
+            color: var(--muted);
+            line-height: 1.75;
+            margin-bottom: 32px;
+        }
+
+        /* ── Hero image ── */
+        .hero-image {
+            width: 100%;
+            border-radius: 10px;
+            margin: 8px 0 40px;
+            display: block;
+            border: 1px solid var(--border);
+        }
+        .image-caption {
+            font-size: 0.82rem;
+            color: #94a3b8;
+            text-align: center;
+            margin-top: -32px;
+            margin-bottom: 40px;
+        }
+
+        /* ── Article body ── */
+        .article-body {
+            max-width: 720px;
+            padding-bottom: 56px;
+        }
+        .article-body h2 {
+            font-size: 1.3rem;
+            color: var(--navy);
+            margin: 40px 0 14px;
+        }
+        .article-body p {
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+        .article-body p:last-child { margin-bottom: 0; }
+
+        /* ── Pull quote ── */
+        .pull-quote {
+            border-left: 4px solid var(--teal);
+            background: var(--light-teal);
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+            margin: 32px 0;
+        }
+        .pull-quote p {
+            font-size: 1.05rem;
+            font-style: italic;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+        .pull-quote cite {
+            font-size: 0.85rem;
+            color: var(--teal);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* ── About box ── */
+        .about-box {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 24px 28px;
+            margin: 40px 0;
+        }
+        .about-box h3 {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--teal);
+            margin-bottom: 10px;
+        }
+        .about-box p {
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .about-box p:last-child { margin-bottom: 0; }
+
+        /* ── CTA ── */
+        .post-cta {
+            background: var(--navy);
+            border-radius: 10px;
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .post-cta p {
+            color: #cbd5e0;
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--teal);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+        .btn:hover { background: #236e79; }
+
+        /* ── Back link ── */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--teal);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+        .back-link:hover { text-decoration: underline; }
+
+        /* ── Footer ── */
+        footer { background: var(--navy); color: #e2e8f0; padding: 40px 0; margin-top: 48px; }
+        footer .container { text-align: center; }
+        footer h3 { font-size: 1.05rem; margin-bottom: 14px; color: white; }
+        footer p  { margin-bottom: 7px; font-size: 0.92rem; }
+        footer a  { color: #7dd3dc; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+        .funding {
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid #1e3a5a;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            .article-header h1 { font-size: 1.5rem; }
+            .nav-logo { display: none; }
+        }
+        .article-body ul { margin: 0 0 22px 22px; }
+        .article-body li { margin-bottom: 8px; }
+        .article-body h3 { color: var(--navy); font-size: 1.1rem; margin: 26px 0 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="site-nav">
+        <div class="container">
+            <a href="/" class="nav-logo">
+                <img src="https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/DCDC_Logo.png" alt="DCDC Network">
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/training/">Training</a></li>
+                <li><a href="/team/">Team</a></li>
+                <li><a href="/about/fair-and-reproducibility/">FAIR</a></li>
+                <li><a href="/resources/">Resources</a></li>
+                <li><a href="/agenda/">Agenda</a></li>
+                <li><a href="/blog/" class="active">Blog</a></li>
+                <li><a href="/newsletter/#subscribe" style="background:#2e8894;color:#fff;padding:6px 14px;border-radius:5px;">Subscribe</a></li>
+                <li><a href="mailto:rendell.dekort@ua.aw">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+            <a href="/">Home</a><span class="sep">/</span>
+            <a href="/blog/">Blog</a><span class="sep">/</span>
+            Kick-Off Summary
+        </div>
+
+        <div class="article-header">
+            <div class="post-meta">
+                <span class="tag">Event</span>
+                <span class="post-date">December 2026</span>
+                <span class="post-date author"><img src="https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/Esther.jpg" alt="Esther Plomp">By Esther Plomp</span>
+            </div>
+            <h1>DCDC-Network: Kick-Off Summary</h1>
+            <p class="lead">From 10 to 12 November the Dutch Caribbean Digital Competence Network kicked off! The DCDC-Network connects researchers, institutions, and professionals across the Dutch Caribbean, from Aruba, Cura&ccedil;ao, and St. Martin to Bonaire, Statia, and Saba, who share a commitment to open data, collaborative research, and building digital capacity in our region.</p>
+        </div>
+
+        <div class="article-body">
+            <img src="https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/kickoff-photo-ek107422.jpg" alt="Participants seated for the plenary programme at the University of Aruba" class="hero-image" style="object-position:50% 50%">
+            <p class="image-caption" style="text-align:center; max-width:560px; margin-left:auto; margin-right:auto;">DCDC Kick-Off Conference, University of Aruba, November 2026. Photo: Edrick Krozendijk, Edrxck Productions.</p>
+
+            <p>In the evening of 10 November, the Network kicked off with a series of talks. We started with inspiring opening remarks from our Minister of Kingdom Relations, Education, Youth, Innovation and Sports, <a href="/kickoff/gerlien-croes/">Gerlien Croes</a>. Her opening remarks were followed by our keynote by <a href="/kickoff/hadeikaye-peterson/">Hadeikaye Peterson</a> on <em>Learning AI Together: What Holds Us Back and What Moves Us Forward</em>. Afterwards <a href="/kickoff/sandy-odor/">Sandy Odor</a> introduced us to important principles of sensitive data in her talk <em>Open Data Meets Privacy: Understanding Personal Data, Data Protection Principles and Individual Rights</em>. The last talk of the evening was by <a href="/kickoff/jeremy-erasmus/">Jeremy Erasmus</a> on <em>Data sharing between government organisations</em>, focusing on Aruba as a case study. The talks were followed by a Q&amp;A with the audience.</p>
+
+            <p>Those who missed the evening can catch up with a <a href="https://www.youtube.com/watch?v=hIjOvkLMSvo" target="_blank" rel="noopener">recording of the talks</a> and the <a href="https://www.youtube.com/watch?v=sZ4N4V4_mDY" target="_blank" rel="noopener">discussion afterwards</a>.</p>
+
+            <h2>Eleven workshops over two days</h2>
+
+            <p>On 11 November participants could choose from eleven workshops. Two to three workshops ran in parallel during each session, so not every workshop could be attended. At the end of the day, the workshop sessions were summarised by participants and organisers so that everyone could catch up on the sessions they had missed.</p>
+
+            <h3>Workshop sessions, 11 November</h3>
+            <ul>
+                <li><a href="https://doi.org/10.5281/zenodo.24776882" target="_blank" rel="noopener">Research for Everyone: Making Knowledge and Digital Tools Accessible to Our Communities</a></li>
+                <li>Workshop by the Network for Archives of Design and Digital Culture (<a href="https://nadd.network/en/articles" target="_blank" rel="noopener">NADD</a>)</li>
+                <li>How to implement Open Science in your organisation</li>
+                <li><a href="https://doi.org/10.5281/zenodo.24776576" target="_blank" rel="noopener">Family history workshop: what are the barriers and needs to access information?</a></li>
+                <li><a href="/blog/dcdc-meets-open-science-community-aruba/">DCDC-Network meets Open Science Community Aruba</a></li>
+                <li>Learning AI by doing: Building Confidence through hands-on practice</li>
+                <li><a href="https://doi.org/10.5281/zenodo.24059056" target="_blank" rel="noopener">How to make existing data more usable and findable (FAIR)?</a></li>
+                <li><a href="https://doi.org/10.5281/zenodo.24200531" target="_blank" rel="noopener">Wikidata workshop</a></li>
+            </ul>
+
+            <img src="https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/kickoff-photo-ek202117.jpg" alt="Participants at a long workshop table, working on laptops, phones and notebooks" class="hero-image" style="object-position:50% 55%">
+            <p class="image-caption" style="text-align:center; max-width:560px; margin-left:auto; margin-right:auto;">Workshop session, 11 November. Photo: Edrick Krozendijk, Edrxck Productions.</p>
+
+            <p>On 12 November we had one workshop round of three sessions, followed by a practical session where people with shared interests came together to see what next steps could look like, and whether these topics could be developed into Working Groups. Working Groups within the DCDC-Network will work together on shared challenges, exchange experiences and ideas, and develop practical solutions that help increase digital competence in the region.</p>
+
+            <h3>Workshop sessions, 12 November</h3>
+            <ul>
+                <li>The DCDC-Network training needs and schedule, based on the needs expressed in our <a href="https://dcdc.network/survey">onboarding survey</a></li>
+                <li>Data Protection in Practice: What Every Organization Needs to Know, an overview of personal data protection in Aruba and the other islands (which could particularly be improved for Aruba)</li>
+                <li>Electoral data</li>
+            </ul>
+
+            <h3>Working group sessions, 12 November</h3>
+            <ul>
+                <li><strong>Family history:</strong> why does tracing ancestors matter in a region where the documents often do not exist?</li>
+                <li><strong>Electoral data:</strong> the chain of the electoral process, and which research questions follow from it.</li>
+                <li><strong>Open Science with government agencies:</strong> engagement has to be built over time, starting from where organisations already publish data, so that it is not extra work.</li>
+                <li><strong>Collaborating across islands and disciplines:</strong> knowledge is fragmented even within a single island. How do we find local experts? How do we get to a coordinated inventory, and offer people opportunities to develop?</li>
+            </ul>
+
+            <h2>What comes next</h2>
+
+            <p>We will keep updating this overview as more materials from the event are shared. Missed the kick-off? <a href="/newsletter/#subscribe">Subscribe to our newsletter</a> to stay informed, with more news about how to take part in these working groups coming soon.</p>
+
+            <p>This kick-off was only the start of the Network. Over the next years we will continue to meet. Our next in-person meeting is on Aruba from 12 to 14 January 2027, on how we can implement the DCDC-Network Training programme (contact Esther, <a href="mailto:esther.plomp@ua.aw">esther.plomp@ua.aw</a>, if you would like to attend). And please save the date for our next conference, at the University of Cura&ccedil;ao on 3 and 4 June 2027.</p>
+
+            <div class="about-box">
+                <h3>About the DCDC Network</h3>
+                <p>The Dutch Caribbean Digital Competence (DCDC) Network was established in 2025 with funding from Open Science NL. It connects the Universities of Aruba, Cura&ccedil;ao, and St. Martin, and Instituto Pedagogico Arubano, with a shared mission: to make research data more reusable, accessible, and transparent across the Dutch Caribbean.</p>
+            </div>
+
+            <a href="/blog/" class="back-link">&#8592; Back to blog</a>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <h3>Contact</h3>
+            <p>For questions about the DCDC Network, reach out to your local coordinator:</p>
+            <p><strong>Aruba:</strong> <a href="mailto:esther.plomp@ua.aw">esther.plomp@ua.aw</a></p>
+            <p><strong>Curaçao:</strong> <a href="mailto:marjorie.alfonso@uoc.cw">marjorie.alfonso@uoc.cw</a></p>
+            <p><strong>St. Martin:</strong> <a href="mailto:raymond.Jessurun@usm.sx">raymond.Jessurun@usm.sx</a></p>
+            <p style="margin-top: 14px;"><strong>Network Administrator:</strong> <a href="mailto:rendell.dekort@ua.aw">rendell.dekort@ua.aw</a></p>
+            <div style="margin-top: 22px; display: flex; gap: 22px; justify-content: center; align-items: center; flex-wrap: wrap;">
+                <a href="https://www.linkedin.com/company/112355986/" target="_blank" rel="noopener" aria-label="DCDC Network on LinkedIn" style="display: inline-flex; align-items: center; gap: 8px; color: #7dd3dc; text-decoration: none; font-size: 0.9rem;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.33V9h3.42v1.56h.05c.48-.9 1.64-1.86 3.38-1.86 3.61 0 4.28 2.38 4.28 5.47v6.28zM5.34 7.43a2.07 2.07 0 01-2.07-2.07 2.07 2.07 0 112.07 2.07zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                    LinkedIn
+                </a>
+                <a href="https://www.instagram.com/dcdcnetwork/" target="_blank" rel="noopener" aria-label="DCDC Network on Instagram" style="display: inline-flex; align-items: center; gap: 8px; color: #7dd3dc; text-decoration: none; font-size: 0.9rem;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.26.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.26.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 01-1.38-.9 3.72 3.72 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 00-2.13 1.38A5.88 5.88 0 00.63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.73 1.47 1.38 2.13a5.88 5.88 0 002.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 002.13-1.38 5.88 5.88 0 001.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 00-1.38-2.13A5.88 5.88 0 0019.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1012 18.16 6.16 6.16 0 0012 5.84zm0 10.16A4 4 0 1112 8a4 4 0 010 8zm6.41-11.85a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+                    Instagram
+                </a>
+            </div>
+            <div class="funding">
+                <p>The DCDC Network is funded by NWO through the Open Science NL program.</p>
+                <img src="https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/openscience_donkerblauw.png" alt="Open Science NL" style="height:40px;width:auto;margin-top:14px;opacity:0.85;">
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

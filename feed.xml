@@ -8,13 +8,33 @@
     <copyright>The DCDC Network. Content licensed CC BY 4.0 unless otherwise noted.</copyright>
     <managingEditor>rendell.dekort@ua.aw (Rendell de Kort)</managingEditor>
     <webMaster>rendell.dekort@ua.aw (Rendell de Kort)</webMaster>
-    <lastBuildDate>Thu, 26 Nov 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:00:00 +0000</lastBuildDate>
     <atom:link href="https://dcdc.network/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/University-of-Aruba/dcdc.network/main/DCDC_Logo.png</url>
       <title>DCDC Network</title>
       <link>https://dcdc.network/</link>
     </image>
+
+    <item>
+      <title>DCDC-Network: Kick-Off Summary</title>
+      <link>https://dcdc.network/blog/kickoff-conference-summary-2026/</link>
+      <guid isPermaLink="true">https://dcdc.network/blog/kickoff-conference-summary-2026/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+      <dc:creator>Esther Plomp</dc:creator>
+      <category>Event</category>
+      <description>Talks, eleven workshops and the first working groups: a summary of the DCDC Network Kick-Off Conference, University of Aruba, 10 to 12 November 2026.</description>
+    </item>
+
+    <item>
+      <title>DCDC-Network meets Open Science Community Aruba</title>
+      <link>https://dcdc.network/blog/dcdc-meets-open-science-community-aruba/</link>
+      <guid isPermaLink="true">https://dcdc.network/blog/dcdc-meets-open-science-community-aruba/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:59:00 +0000</pubDate>
+      <dc:creator>Esther Plomp</dc:creator>
+      <category>Community</category>
+      <description>What the Open Science Community Aruba discussed at the DCDC Kick-Off Conference: open data, open communication, and a student research event on 10 November 2027.</description>
+    </item>
 
     <item>
       <title>From open research to real impact: my experience at the National Open Science Festival 2026</title>
